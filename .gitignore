@@ -1,0 +1,26 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+coverage/
+
+# 环境变量（含密钥，勿提交）
+.env
+.env.local
+.env.*.local
+
+# Docker 数据卷与本地数据
+volumes/
+*.log
+
+# 测试素材（含个人信息的示例文件）
+backend/test-files/
+
+# 独立小实验，不属于本项目
+cookie-session-login/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+*.tsbuildinfo
